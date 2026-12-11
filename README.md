@@ -6,6 +6,6 @@ A scroll-based interface for exploring random wikis from around 35 (mostly) Wiki
 
 ## **Disclaimer**
 
-This project is not affiliated with or endorsed by any of the sites or organizations used for content for this website. All trademarks, copyrights, and content remain the property of their respective owners. Content is used under the terms of the respective licenses or for fair-use purposes where applicable. Please contact the developer regarding any legal communication [here](mailto:badhrihari123@gmail.com "badhrihari123@gmail.com").
+This project is not affiliated with or endorsed by any of the sites or organizations used for content for this website. All trademarks, copyrights, and content remain the property of their respective owners. Content is used under the terms of the respective licenses or for fair-use purposes where applicable.
 
 All rights reserved.
